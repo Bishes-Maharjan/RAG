@@ -1,0 +1,9 @@
+wikipedia
+langchain
+langchain-embeddings-huggingface
+langchain-llms-ollama
+chromadb
+langchain-community
+imutils
+numpy
+PyPDF2
